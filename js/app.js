@@ -114,6 +114,7 @@
   $('ctaHeading').textContent = C.ctaHeading;
   $('ctaText').textContent = C.ctaText;
   $('ctaEmail').href = 'mailto:' + C.person.email;
+  $('ctaEmail').textContent = '✉ ' + C.person.email;
   $('socialsRow').innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('');
 
   /* nav, progress, reveal, counters */
