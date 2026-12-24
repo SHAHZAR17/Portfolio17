@@ -18,7 +18,7 @@ window.PORTFOLIO_CONFIG = {
     "role": "Video Editor",
     "tagline": "I cut video that holds attention — every second earns the next.",
     "availability": "Available for select projects",
-    "photo": "assets/img/shahzar.svg",
+    "photo": "assets/img/shahzar.svg?v=2",
     "location": "Pakistan · Working worldwide",
     "email": "shahzarmmalik@gmail.com",
     "aboutHeading": "An editor who thinks like a storyteller.",
