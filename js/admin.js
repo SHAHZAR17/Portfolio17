@@ -70,6 +70,13 @@
       ${text('Heading', 'ctaHeading', C.ctaHeading)}
       ${text('Text', 'ctaText', C.ctaText, true)}
     </div>
+    <div class="card"><h2>📦 Packages &amp; FAQ headings</h2><p class="hint"></p>
+      <div class="row">${text('Packages heading', 'packagesHeading', C.packagesHeading)}${text('Packages sub-heading', 'packagesSub', C.packagesSub)}</div>
+      ${text('FAQ heading', 'faqHeading', C.faqHeading)}</div>
+    ${listSection('📦 Packages', 'Features separated by | character.', 'packages',
+      [['Name', 'name'], ['Badge / price text', 'price'], ['Features (| separated)', 'features', true]])}
+    ${listSection('❓ FAQs', 'Questions clients ask, answered.', 'faqs',
+      [['Question', 'q'], ['Answer', 'a', true]])}
     ${listSection('🔗 Social links', 'Footer links — GitHub, LinkedIn, Upwork, email…', 'socials',
       [['Label', 'label'], ['URL', 'url']])}
     `;
@@ -90,6 +97,8 @@
     videos: { title: 'New video', category: 'Category', driveId: '', file: '', note: '' },
     services: { icon: '✨', title: 'New service', text: '' },
     process: { step: '05', title: 'New step', text: '' },
+    packages: { name: 'New package', price: 'Request a quote', features: 'Feature one|Feature two' },
+    faqs: { q: 'New question?', a: '' },
     socials: { label: 'Link', url: 'https://' }
   };
 
