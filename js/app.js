@@ -74,11 +74,6 @@
   $('servicesGrid').innerHTML = C.services.map((s) => `
     <article class="service-card"><span class="service-icon">${esc(s.icon)}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></article>`).join('');
 
-  $('projectsHeading').textContent = C.projectsHeading;
-  $('projectsSub').textContent = C.projectsSub;
-  $('projectsGrid').innerHTML = C.projects.map((p) => `
-    <article class="work-card"><p class="work-stack">${esc(p.stack)}</p><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>
-    ${p.link ? `<a class="work-link" href="${esc(p.link)}" target="_blank" rel="noopener">View project ↗</a>` : ''}</article>`).join('');
   $('skillsRow').innerHTML = C.skills.map((s) => `<span class="skill">${esc(s)}</span>`).join('');
 
   $('aboutHeading').textContent = C.person.aboutHeading;
