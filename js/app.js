@@ -84,6 +84,32 @@
   $('processGrid').innerHTML = C.process.map((p) => `
     <article class="process-card"><span class="process-step">${esc(p.step)}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></article>`).join('');
 
+  $('packagesHeading').textContent = C.packagesHeading;
+  $('packagesSub').textContent = C.packagesSub;
+  $('packagesGrid').innerHTML = C.packages.map((pk) => `
+    <article class="service-card package-card"><p class="work-stack">${esc(pk.price)}</p><h3>${esc(pk.name)}</h3>
+    <ul class="package-features">${pk.features.split('|').map((f) => `<li>${esc(f.trim())}</li>`).join('')}</ul>
+    <a class="btn btn-outline" href="#book">Book this package</a></article>`).join('');
+  $('faqHeading').textContent = C.faqHeading;
+  $('faqList').innerHTML = C.faqs.map((f) => `
+    <details class="faq-item"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
+  $('contactEmail').textContent = C.person.email;
+  $('contactEmail').href = 'mailto:' + C.person.email;
+  $('contactLocation').textContent = C.person.location;
+  $('contactAvailability').textContent = C.person.availability;
+  $('contactSocials').innerHTML = C.socials.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('');
+  $('bookForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const subject = encodeURIComponent('Video editing booking — ' + d.get('type'));
+    const body = encodeURIComponent(
+      'Name: ' + d.get('name') + '\nProject type: ' + d.get('type') +
+      '\nDeadline: ' + (d.get('deadline') || '-') +
+      '\nFootage link: ' + (d.get('footage') || '-') +
+      '\n\nAbout the project:\n' + (d.get('details') || '-'));
+    location.href = 'mailto:' + C.person.email + '?subject=' + subject + '&body=' + body;
+  });
+
   $('ctaHeading').textContent = C.ctaHeading;
   $('ctaText').textContent = C.ctaText;
   $('ctaEmail').href = 'mailto:' + C.person.email;
