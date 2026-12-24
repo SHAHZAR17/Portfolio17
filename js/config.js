@@ -1,12 +1,12 @@
 /* ============================================================
    SHAHZAR PORTFOLIO — EDIT EVERYTHING HERE (or use admin.html)
-   This one file controls all text, links, videos, projects,
+   This one file controls all text, links, videos,
    services, stats and colours on the site.
    ============================================================ */
 window.PORTFOLIO_CONFIG = {
   "site": {
-    "title": "Malik Shahzar Mahmood — Video Editor & Web Developer",
-    "description": "Portfolio of Malik Shahzar Mahmood: cinematic video editing and full-stack web development. Watch the work, then start a project.",
+    "title": "Malik Shahzar Mahmood — Video Editor",
+    "description": "Portfolio of Malik Shahzar Mahmood, video editor: cinematic cuts for automotive, moto, corporate, conference and client promo films. Watch the work, then start a project.",
     "accent": "#3D8BFF",
     "accent2": "#A15CFF",
     "background": "#0B0E14"
@@ -15,23 +15,23 @@ window.PORTFOLIO_CONFIG = {
     "firstName": "Malik Shahzar",
     "lastName": "Mahmood",
     "initials": "SM",
-    "role": "Video Editor × Full-Stack Web Developer",
-    "tagline": "I cut video that holds attention — and build web experiences that just work.",
+    "role": "Video Editor",
+    "tagline": "I cut video that holds attention — every second earns the next.",
     "availability": "Available for select projects",
     "photo": "assets/img/shahzar.svg",
     "location": "Pakistan · Working worldwide",
     "email": "shahzarmmalik@gmail.com",
-    "aboutHeading": "One person. Two crafts. Zero hand-offs.",
-    "about": "Most clients hire an editor for the video and a developer for the page it lives on — and lose time translating between them. I do both. I edit the film, then build the fast, polished web experience around it, so the story, the pacing and the page all pull in the same direction.",
-    "about2": "From automotive and moto films to corporate ceremonies, conference coverage and client promos, my edits are built around one rule: every second earns the next. On the web side, that same discipline becomes clean architecture, robust APIs and interfaces that feel effortless."
+    "aboutHeading": "An editor who thinks like a storyteller.",
+    "about": "I'm a video editor specialising in films that hold attention: automotive and moto edits with real momentum, corporate ceremonies handled with polish, conference coverage with a clear narrative thread, and client promos cut to sell the message in seconds.",
+    "about2": "My rule on every timeline is simple — every second earns the next. Clean cuts, rhythm-first pacing, sound that supports the story, and a final export delivered ready for wherever it will be watched: YouTube, social, or the big screen at your event."
   },
   "stats": [
     { "value": "9", "suffix": "", "label": "Featured video edits" },
-    { "value": "2", "suffix": "", "label": "Crafts, one hire" },
+    { "value": "5", "suffix": "+", "label": "Editing genres" },
     { "value": "100", "suffix": "%", "label": "End-to-end ownership" },
     { "value": "24", "suffix": "h", "label": "Reply turnaround" }
   ],
-  "marquee": ["Video Editing", "Motion & Pacing", "Full-Stack Web Apps", "Backend APIs", "Corporate Films", "Automotive Edits", "Event Coverage", "Performance"],
+  "marquee": ["Video Editing", "Automotive Films", "Moto Edits", "Corporate Events", "Conference Coverage", "Client Promos", "Travel Films", "Social Cuts"],
   "videosHeading": "Selected video edits",
   "videosSub": "Real client-style work, playable right here. Press play — no downloads, no waiting.",
   "driveFolder": "https://drive.google.com/drive/folders/1VvKRAFIkUZs6fvRnx0f0RkFrFCTr9B9o?usp=drive_link",
@@ -47,33 +47,25 @@ window.PORTFOLIO_CONFIG = {
     { "title": "Pasadena — Alt Cut", "category": "City / Travel Film", "driveId": "1L12nfdfuYMFYVMLi9OPC2cTx_2XiMwmC", "file": "Pasadena 2_1.mp4", "note": "An alternate pass on Pasadena — different rhythm, same city." }
   ],
   "servicesHeading": "What I do",
-  "servicesSub": "Hire one craft, or hand me the whole pipeline — film to finished page.",
+  "servicesSub": "One specialism, done properly: editing that makes footage worth watching.",
   "services": [
-    { "icon": "🎬", "title": "Video editing", "text": "Cinematic cuts for promos, events, automotive and social — paced to hold attention to the last frame." },
-    { "icon": "⚙️", "title": "Backend development", "text": "Robust APIs and server architecture, built to hold up under real traffic." },
-    { "icon": "🧩", "title": "Full-stack web apps", "text": "End-to-end products, from the database up to a polished, working interface." },
-    { "icon": "🔗", "title": "API & systems integration", "text": "Connecting your product to the tools and services it needs to talk to." },
-    { "icon": "⚡", "title": "Performance & optimization", "text": "Faster load times and leaner code, so the product feels effortless to use." },
-    { "icon": "🚀", "title": "Film + landing page", "text": "The signature package: I edit your video and build the page that converts viewers into clients." }
-  ],
-  "projectsHeading": "Web work",
-  "projectsSub": "Systems built for structure, speed, and the details in between.",
-  "projects": [
-    { "title": "Inventory Management API", "stack": "Node.js · PostgreSQL · Docker", "text": "A backend built for accuracy at scale — clean schema, documented endpoints, containerised deploys.", "link": "" },
-    { "title": "E-Commerce Platform", "stack": "Django · React · Stripe", "text": "Storefront to checkout in one flow, with payments wired end to end.", "link": "" },
-    { "title": "Real-Time Chat App", "stack": "Socket.io · Redis · Express", "text": "Live messaging with presence and rooms — latency you don't notice.", "link": "" },
-    { "title": "SaaS Analytics Dashboard", "stack": "TypeScript · GraphQL · AWS", "text": "Data-dense screens that stay fast, typed from API to interface.", "link": "" }
+    { "icon": "🎬", "title": "Video editing", "text": "Cinematic cuts paced to hold attention to the last frame — story first, always." },
+    { "icon": "🏎️", "title": "Automotive & moto films", "text": "Speed you can feel: rhythm-first edits for car shows, rides and action footage." },
+    { "icon": "🏢", "title": "Corporate & ceremonies", "text": "Formal occasions edited with polish — ribbon cuttings, launches and company films." },
+    { "icon": "🎤", "title": "Conference & event coverage", "text": "Multi-part event edits with a clear narrative thread and clean audio." },
+    { "icon": "📣", "title": "Client promos & ads", "text": "Short, sharp promos cut to sell the message in seconds, built for the feed." },
+    { "icon": "✂️", "title": "Revisions & final delivery", "text": "Structured revision rounds and exports sized for YouTube, social or event screens." }
   ],
   "processHeading": "How working with me goes",
   "process": [
     { "step": "01", "title": "Watch & talk", "text": "You see real work above — then we talk goals, deadline and budget in plain language." },
-    { "step": "02", "title": "First cut / first build", "text": "You get something real to react to fast — a first edit or a working build, not a mock-up." },
+    { "step": "02", "title": "First cut", "text": "You get a real first edit to react to fast — not a storyboard, the actual film taking shape." },
     { "step": "03", "title": "Refine together", "text": "Structured revision rounds. Every decision explained, nothing hidden." },
-    { "step": "04", "title": "Deliver & support", "text": "Final files, deployed site, and a hand-over you can actually maintain." }
+    { "step": "04", "title": "Final delivery", "text": "Final exports in every format you need — YouTube, social, or event screen — ready to publish." }
   ],
-  "skills": ["Premiere Pro", "After Effects", "Node.js", "Python", "React", "PostgreSQL", "Docker", "AWS", "MongoDB", "TypeScript", "Django", "GraphQL"],
-  "ctaHeading": "Have a project worth building well?",
-  "ctaText": "I take on a small number of projects at a time, so every one gets full attention. Tell me what you're making — I'll reply within 24 hours.",
+  "skills": ["Premiere Pro", "After Effects", "Colour Grading", "Sound Design", "Motion Graphics", "Subtitles & Captions", "Social Cuts", "YouTube Edits"],
+  "ctaHeading": "Have footage worth cutting well?",
+  "ctaText": "I take on a small number of projects at a time, so every one gets full attention. Tell me what you're filming — I'll reply within 24 hours.",
   "socials": [
     { "label": "GitHub", "url": "https://github.com/SHAHZAR17" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
