@@ -3,22 +3,12 @@
 Video editing × full-stack web development portfolio. Static site (HTML/CSS/JS),
 no build step. Videos stream from Google Drive, so the repo stays light and fast.
 
-## Deploy on GitHub Pages (one time, ~2 minutes)
+## Live site
 
-1. Create a new **public** repository on GitHub, e.g. `shahzar-portfolio`.
-2. Push this folder to it:
-   ```bash
-   git init && git add . && git commit -m "Portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/shahzar-portfolio.git
-   git push -u origin main
-   ```
-3. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-   The included workflow (`.github/workflows/pages.yml`) deploys automatically.
-4. Your site goes live at `https://<your-username>.github.io/shahzar-portfolio/`
-   (for a root URL with no repo name, name the repo `<your-username>.github.io`).
-
-Every later push to `main` redeploys automatically.
+**https://shahzar17.github.io/Portfolio17/** — deployed with GitHub Pages
+(Settings → Pages → Deploy from a branch → `main` / root). Every push to
+`main` redeploys automatically. The Settings page is at
+https://shahzar17.github.io/Portfolio17/admin.html
 
 ## Edit everything — Site Settings
 
