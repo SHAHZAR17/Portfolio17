@@ -1,6 +1,6 @@
 # Malik Shahzar Mahmood — Portfolio
 
-Video editing × full-stack web development portfolio. Static site (HTML/CSS/JS),
+Video editing portfolio. Static site (HTML/CSS/JS),
 no build step. Videos stream from Google Drive, so the repo stays light and fast.
 
 ## Live site
@@ -14,7 +14,7 @@ https://shahzar17.github.io/Portfolio17/admin.html
 
 Open **`/admin.html`** on the live site (also linked in the footer as "Site settings").
 Every piece of content is editable there: name, photo, colours, stats, videos,
-services, projects, process, social links.
+services, process, social links.
 
 - **Save & Preview** — instant preview on your device.
 - **Publish to GitHub** — commits the changes so clients see them (needs a
