@@ -66,6 +66,7 @@
     card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openVideo(+card.dataset.index); } });
   });
   $('modalClose').addEventListener('click', closeVideo);
+  const sr = $('showreelBtn'); if (sr) sr.addEventListener('click', () => openVideo(0));
   modal.addEventListener('click', (e) => { if (e.target === modal) closeVideo(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) closeVideo(); });
 
