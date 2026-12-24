@@ -66,6 +66,21 @@ window.PORTFOLIO_CONFIG = {
   "skills": ["Premiere Pro", "After Effects", "Colour Grading", "Sound Design", "Motion Graphics", "Subtitles & Captions", "Social Cuts", "YouTube Edits"],
   "ctaHeading": "Have footage worth cutting well?",
   "ctaText": "I take on a small number of projects at a time, so every one gets full attention. Tell me what you're filming — I'll reply within 24 hours.",
+  "packagesHeading": "Editing packages",
+  "packagesSub": "Pick a starting point — every package is tailored after a short chat about your footage and deadline.",
+  "packages": [
+    { "name": "Social Cut", "price": "Request a quote", "features": "1 short-form edit (Reels / Shorts / TikTok)|Captions & subtitles included|Music + sound design|2 revision rounds|Delivered in 48 hours" },
+    { "name": "Event Film", "price": "Most booked", "features": "Full event highlight film (3-8 min)|Ceremonies, conferences & launches|Colour grade + clean audio|Title cards & lower thirds|3 revision rounds" },
+    { "name": "Promo / Ad Film", "price": "Request a quote", "features": "Client promo or ad cut (30-90 sec)|Hook-first pacing for the feed|Motion graphics & logo sting|Versions for every platform|Priority delivery" }
+  ],
+  "faqHeading": "Questions clients ask",
+  "faqs": [
+    { "q": "How do I send you my footage?", "a": "Upload it to Google Drive or WeTransfer and share the link. I work with phone, camera and drone footage in any common format." },
+    { "q": "How fast is delivery?", "a": "Short social cuts in about 48 hours. Event and promo films typically take 3-5 days depending on footage length. Rush delivery is available — ask when you book." },
+    { "q": "How many revisions do I get?", "a": "Every package includes structured revision rounds. You comment on the first cut, I refine, and we repeat until it feels right." },
+    { "q": "What do you edit with?", "a": "Premiere Pro and After Effects, with colour grading, sound design, captions and motion graphics included in the workflow." },
+    { "q": "Can you match my brand style?", "a": "Yes — send your logo, colours, fonts or a reference video and the edit will match your brand exactly." }
+  ],
   "socials": [
     { "label": "GitHub", "url": "https://github.com/SHAHZAR17" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
