@@ -61,11 +61,6 @@
     ${listSection('Services', 'What clients can hire you for.', 'services',
       [['Icon (emoji)', 'icon'], ['Title', 'title'], ['Description', 'text', true]])}
 
-    <div class="card"><h2>💻 Web work section</h2><p class="hint"></p>
-      <div class="row">${text('Heading', 'projectsHeading', C.projectsHeading)}${text('Sub-heading', 'projectsSub', C.projectsSub)}</div></div>
-    ${listSection('Projects', 'Web projects. Add a link when one is live.', 'projects',
-      [['Title', 'title'], ['Tech stack', 'stack'], ['Link (optional)', 'link'], ['Description', 'text', true]])}
-
     <div class="card"><h2>🪜 Process</h2><p class="hint"></p>
       ${text('Heading', 'processHeading', C.processHeading)}</div>
     ${listSection('Process steps', 'How working with you goes, step by step.', 'process',
@@ -94,7 +89,6 @@
     stats: { value: '0', suffix: '+', label: 'New stat' },
     videos: { title: 'New video', category: 'Category', driveId: '', file: '', note: '' },
     services: { icon: '✨', title: 'New service', text: '' },
-    projects: { title: 'New project', stack: '', text: '', link: '' },
     process: { step: '05', title: 'New step', text: '' },
     socials: { label: 'Link', url: 'https://' }
   };
