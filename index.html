@@ -23,7 +23,7 @@
   <div class="container header-inner">
     <a href="#top" class="brand"><span class="brand-mark" id="brandMark">SM</span><span class="brand-name" id="brandName">Shahzar Mahmood</span></a>
     <nav class="main-nav" id="mainNav" aria-label="Primary">
-      <a href="#work">Video Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a>
+      <a href="#work">Video Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#faq">FAQ</a>
     </nav>
     <a href="#contact" class="btn btn-ghost nav-cta">Let's talk</a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -76,6 +76,38 @@
   <section class="container section" id="process" data-animate>
     <div class="section-head"><p class="eyebrow">Process</p><h2 id="processHeading"></h2></div>
     <div class="process-grid" id="processGrid"></div>
+  </section>
+
+  <section class="container section" id="packages" data-animate>
+    <div class="section-head"><p class="eyebrow">Packages</p><h2 id="packagesHeading"></h2><p id="packagesSub"></p></div>
+    <div class="services-grid" id="packagesGrid"></div>
+  </section>
+
+  <section class="container section" id="faq" data-animate>
+    <div class="section-head"><p class="eyebrow">FAQ</p><h2 id="faqHeading"></h2></div>
+    <div class="faq-list" id="faqList"></div>
+  </section>
+
+  <section class="container section" id="book" data-animate>
+    <div class="section-head"><p class="eyebrow">Book an edit</p><h2>Tell me about your footage</h2><p>Fill this in and it opens a ready-to-send email to me — no account, no waiting.</p></div>
+    <div class="book-grid">
+      <form class="book-form" id="bookForm">
+        <label>Your name<input required name="name" type="text" placeholder="e.g. Ahmed Raza"></label>
+        <label>Project type<select name="type"><option>Social cut (Reels / Shorts)</option><option>Event film</option><option>Corporate / ceremony</option><option>Automotive / moto film</option><option>Client promo / ad</option><option>Something else</option></select></label>
+        <label>Deadline<input name="deadline" type="text" placeholder="e.g. This Friday"></label>
+        <label>Footage link (Drive / WeTransfer)<input name="footage" type="url" placeholder="https://drive.google.com/..."></label>
+        <label>About the project<textarea name="details" rows="4" placeholder="What is the video for, how long should it be, any reference style you like?"></textarea></label>
+        <button class="btn btn-primary btn-lg" type="submit">Send booking request ✉</button>
+      </form>
+      <aside class="contact-card">
+        <h3>Contact details</h3>
+        <p>📧 <a id="contactEmail" href="#"></a></p>
+        <p>📍 <span id="contactLocation"></span></p>
+        <p>🟢 <span id="contactAvailability"></span></p>
+        <p>⏱ Replies within 24 hours</p>
+        <div class="footer-social" id="contactSocials"></div>
+      </aside>
+    </div>
   </section>
 
   <section class="container closing" id="contact" data-animate>
